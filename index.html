@@ -37,26 +37,24 @@ details ul{padding-left:1.4rem}
 footer{padding:1.5rem 0 2.5rem;color:var(--muted);font-size:.9rem}
 @media(max-width:38rem){.grid{grid-template-columns:1fr}dl div{grid-template-columns:1fr}.wrap{width:calc(100% - 2rem)}}
 
-.timeline{margin-top:1.6rem}
-.timeline h3{margin-bottom:.2rem}
-.timeline p{margin-bottom:.8rem}
-.timeline ul,.career-list{margin:0;padding:0;list-style:none}
-.timeline li{display:grid;grid-template-columns:minmax(11.5rem,1fr) minmax(13rem,1.5fr);gap:.25rem 1rem;align-items:center;padding:.4rem 0}
-.timeline-axis{display:grid;grid-template-columns:repeat(9,1fr);gap:.2rem;font-size:.875rem;color:var(--muted);text-align:center}
-.timeline-axis span:first-child{grid-column:1}
-.timeline-axis span:nth-child(2){grid-column:3}
-.timeline-axis span:nth-child(3){grid-column:5}
-.timeline-axis span:nth-child(4){grid-column:7}
-.timeline-axis span:last-child{grid-column:9}
-.timeline-label{display:grid}
-.timeline-years,.career-tech{color:var(--muted);font-size:.9rem}
-.timeline-track{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:.2rem;background:repeating-linear-gradient(90deg,var(--line) 0 1px,transparent 1px calc(100% / 9));align-items:center;min-height:1rem}
-.timeline-track span{height:.55rem;background:var(--accent);border-radius:.2rem}
+.skillset,.career-list{padding:0;margin:0;list-style:none}
+#stack h3{margin:1.1rem 0 .35rem;font-size:1rem}
+.period-note{font-size:.9rem;color:var(--muted);margin-bottom:1rem}
+.skillrow{display:grid;grid-template-columns:minmax(6.8rem,10rem) minmax(0,1fr) 5.4rem;gap:.6rem;align-items:center;font-size:.93rem;line-height:1.5;padding:.22rem 0}
+.duration,.axis>span:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.rail,.axis>div{position:relative}
+.rail{height:.85rem;background:repeating-linear-gradient(to right,var(--line) 0 1px,transparent 1px 6.7039%)}
+.rail i{position:absolute;top:.17rem;height:.5rem;background:var(--accent);border-radius:2px}
+.axis{color:var(--muted);font-size:.82rem}
+.axis>div{height:1.4rem}.axis>div span{position:absolute;top:0}
+.career-tags{display:flex;flex-wrap:wrap;gap:.3rem;margin:.45rem 0 0;padding:0;list-style:none}
+.career-tags span{display:inline-block;font-size:.84rem;background:#e8f2ed;border-radius:.3rem;padding:.1rem .55rem;color:var(--ink)}
+@media(max-width:38rem){.skillrow{grid-template-columns:6.5rem minmax(0,1fr) 4.3rem;gap:.3rem}.axis{font-size:.75rem}}
 .career-list li{display:grid;grid-template-columns:11.5rem minmax(0,1fr);gap:.25rem 1rem;padding:1rem 0;border-bottom:1px solid var(--line)}
 .career-list li:last-child{border-bottom:0}
 .career-list p{margin-top:.25rem}
 .career-period{font-variant-numeric:tabular-nums;color:var(--muted);font-size:.9rem}
-@media(max-width:38rem){.timeline li,.career-list li{grid-template-columns:1fr}.timeline-axis{margin-top:.4rem}.timeline-axis-spacer{display:none}}
+@media(max-width:38rem){.career-list li{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -70,21 +68,21 @@ footer{padding:1.5rem 0 2.5rem;color:var(--muted);font-size:.9rem}
 <article class="card"><h3>既存サービスの保守・改善</h3><p>ログや再現条件から障害の原因を切り分け、改修、PRレビュー、受け入れ確認まで対応します。</p></article>
 <article class="card"><h3>生成AI機能の開発</h3><p>Azure OpenAI Serviceを使ったGPT応答機能の開発、プロンプト管理、ログ仕様の策定を経験しています。</p></article>
 </div></section>
-<section id="stack"><h2>技術スタック</h2><dl>
-<div><dt>バックエンド・API</dt><dd>Ruby on Rails、TypeScript（Node.js）、GraphQL</dd></div>
-<div><dt>検索</dt><dd>Apache Solr</dd></div>
-<div><dt>インフラ・運用</dt><dd>AWS、CloudWatch、Docker、LXC</dd></div>
-<div><dt>生成AI</dt><dd>Azure OpenAI Service</dd></div>
-</dl><div class="timeline"><h3>主な技術の使用時期</h3><p class="muted">職務経歴書に記載のある案件を年単位で表示しています。</p><ul>
-<li aria-hidden="true"><span class="timeline-axis-spacer"></span><div class="timeline-axis"><span>2018</span><span>2020</span><span>2022</span><span>2024</span><span>2026</span></div></li>
-<li><span class="timeline-label"><strong>Ruby on Rails</strong><span class="timeline-years">2018〜20年、2022年、2023〜26年</span></span><span class="timeline-track" aria-hidden="true"><span style="grid-column:1/span 3"></span><span style="grid-column:5/span 1"></span><span style="grid-column:6/span 4"></span></span></li>
-<li><span class="timeline-label"><strong>AWS</strong><span class="timeline-years">2018〜20年、2022年、2023〜26年</span></span><span class="timeline-track" aria-hidden="true"><span style="grid-column:1/span 3"></span><span style="grid-column:5/span 1"></span><span style="grid-column:6/span 4"></span></span></li>
-<li><span class="timeline-label"><strong>Python</strong><span class="timeline-years">2021〜22年、2023年</span></span><span class="timeline-track" aria-hidden="true"><span style="grid-column:4/span 2"></span><span style="grid-column:6/span 1"></span></span></li>
-<li><span class="timeline-label"><strong>TypeScript</strong><span class="timeline-years">2020年、2022年</span></span><span class="timeline-track" aria-hidden="true"><span style="grid-column:3/span 1"></span><span style="grid-column:5/span 1"></span></span></li>
-<li><span class="timeline-label"><strong>GraphQL</strong><span class="timeline-years">2022年</span></span><span class="timeline-track" aria-hidden="true"><span style="grid-column:5/span 1"></span></span></li>
-<li><span class="timeline-label"><strong>Solr</strong><span class="timeline-years">2023〜26年</span></span><span class="timeline-track" aria-hidden="true"><span style="grid-column:6/span 4"></span></span></li>
-<li><span class="timeline-label"><strong>Azure OpenAI Service</strong><span class="timeline-years">2023〜26年の案件で使用</span></span><span class="timeline-track" aria-hidden="true"><span style="grid-column:6/span 4"></span></span></li>
-</ul></div></section>
+<section id="stack"><h2>技術スタック</h2><p class="period-note">バーは各技術を使用した案件の参画期間です。右端は重複月を除いた合計です。</p><div class="skillrow axis" aria-hidden="true"><span></span><div><span style="left:0.000%">2012</span><span style="left:26.816%">2016</span><span style="left:53.631%">2020</span><span style="left:80.447%">2024</span></div><span>通算</span></div><h3>フロントエンド</h3><ul class="skillset"><li class="skillrow" title="2018年5月〜2020年4月、2021年11月〜2022年2月、2023年7月〜2026年11月"><span>JavaScript</span><span class="rail" role="img" aria-label="2018年5月〜2020年4月、2021年11月〜2022年2月、2023年7月〜2026年11月"><i style="left:42.458%;width:13.408%"></i><i style="left:65.922%;width:2.235%"></i><i style="left:77.095%;width:22.905%"></i></span><span class="duration">5年9ヶ月</span></li>
+<li class="skillrow" title="2020年2月、2022年1月〜2022年6月"><span>TypeScript</span><span class="rail" role="img" aria-label="2020年2月、2022年1月〜2022年6月"><i style="left:54.190%;width:0.559%"></i><i style="left:67.039%;width:3.352%"></i></span><span class="duration">7ヶ月</span></li>
+<li class="skillrow" title="2013年8月〜2013年9月、2018年5月〜2020年4月、2021年11月〜2022年2月"><span>HTML・CSS</span><span class="rail" role="img" aria-label="2013年8月〜2013年9月、2018年5月〜2020年4月、2021年11月〜2022年2月"><i style="left:10.615%;width:1.117%"></i><i style="left:42.458%;width:13.408%"></i><i style="left:65.922%;width:2.235%"></i></span><span class="duration">2年6ヶ月</span></li></ul>
+<h3>バックエンド・API</h3><ul class="skillset"><li class="skillrow" title="2018年5月〜2020年4月、2022年1月〜2022年6月、2023年7月〜2026年11月"><span>Ruby on Rails</span><span class="rail" role="img" aria-label="2018年5月〜2020年4月、2022年1月〜2022年6月、2023年7月〜2026年11月"><i style="left:42.458%;width:13.408%"></i><i style="left:67.039%;width:3.352%"></i><i style="left:77.095%;width:22.905%"></i></span><span class="duration">5年11ヶ月</span></li>
+<li class="skillrow" title="2021年11月〜2022年2月、2023年3月"><span>Python</span><span class="rail" role="img" aria-label="2021年11月〜2022年2月、2023年3月"><i style="left:65.922%;width:2.235%"></i><i style="left:74.860%;width:0.559%"></i></span><span class="duration">5ヶ月</span></li>
+<li class="skillrow" title="2022年1月〜2022年6月"><span>GraphQL</span><span class="rail" role="img" aria-label="2022年1月〜2022年6月"><i style="left:67.039%;width:3.352%"></i></span><span class="duration">6ヶ月</span></li></ul>
+<h3>データベース・検索</h3><ul class="skillset"><li class="skillrow" title="2012年6月〜2012年10月、2018年5月〜2020年4月、2022年1月〜2022年6月"><span>MySQL</span><span class="rail" role="img" aria-label="2012年6月〜2012年10月、2018年5月〜2020年4月、2022年1月〜2022年6月"><i style="left:2.793%;width:2.793%"></i><i style="left:42.458%;width:13.408%"></i><i style="left:67.039%;width:3.352%"></i></span><span class="duration">2年11ヶ月</span></li>
+<li class="skillrow" title="2023年7月〜2026年11月"><span>MariaDB</span><span class="rail" role="img" aria-label="2023年7月〜2026年11月"><i style="left:77.095%;width:22.905%"></i></span><span class="duration">3年5ヶ月</span></li>
+<li class="skillrow" title="2021年11月〜2022年2月"><span>BigQuery</span><span class="rail" role="img" aria-label="2021年11月〜2022年2月"><i style="left:65.922%;width:2.235%"></i></span><span class="duration">4ヶ月</span></li>
+<li class="skillrow" title="2023年7月〜2026年11月"><span>Solr</span><span class="rail" role="img" aria-label="2023年7月〜2026年11月"><i style="left:77.095%;width:22.905%"></i></span><span class="duration">3年5ヶ月</span></li></ul>
+<h3>インフラ・その他</h3><ul class="skillset"><li class="skillrow" title="2018年5月〜2020年4月、2021年11月〜2022年6月、2023年7月〜2026年11月"><span>AWS</span><span class="rail" role="img" aria-label="2018年5月〜2020年4月、2021年11月〜2022年6月、2023年7月〜2026年11月"><i style="left:42.458%;width:13.408%"></i><i style="left:65.922%;width:4.469%"></i><i style="left:77.095%;width:22.905%"></i></span><span class="duration">6年1ヶ月</span></li>
+<li class="skillrow" title="2023年3月"><span>Azure</span><span class="rail" role="img" aria-label="2023年3月"><i style="left:74.860%;width:0.559%"></i></span><span class="duration">1ヶ月</span></li>
+<li class="skillrow" title="2022年1月〜2022年6月、2023年7月〜2026年11月"><span>Docker</span><span class="rail" role="img" aria-label="2022年1月〜2022年6月、2023年7月〜2026年11月"><i style="left:67.039%;width:3.352%"></i><i style="left:77.095%;width:22.905%"></i></span><span class="duration">3年11ヶ月</span></li>
+<li class="skillrow" title="2023年7月〜2026年11月"><span>Azure OpenAI Service</span><span class="rail" role="img" aria-label="2023年7月〜2026年11月"><i style="left:77.095%;width:22.905%"></i></span><span class="duration">3年5ヶ月</span></li></ul></section>
+
 <section id="history"><h2>主な実績</h2>
 <details open><summary>FAQ・ヘルプデスク製品の開発・運用</summary><p class="muted">2023年から参画</p><ul>
 <li>新機能開発、既存機能の改修、PRレビュー、QA受け入れ、仕様資料の作成</li>
@@ -96,14 +94,14 @@ footer{padding:1.5rem 0 2.5rem;color:var(--muted);font-size:.9rem}
 <details><summary>データパイプライン・地理データ処理</summary><p>データパイプライン開発や、農地関連システム向けの地番履歴の処理、登記簿データからのGeoJSON生成を経験しました。</p></details>
 </section>
 <section id="career"><h2>職歴</h2><ol class="career-list" role="list">
-<li><span class="career-period">2023年7月〜2026年11月</span><div><h3>FAQ・ヘルプデスク製品</h3><p>フロントエンド・バックエンドの新機能開発と保守を担当。問い合わせ導線の可視化や操作履歴、生成AIを使った応答機能を開発し、検索・DBの性能改善と障害調査にも対応しました。</p><p class="career-tech">Ruby on Rails、JavaScript、MariaDB、Solr、AWS、Azure OpenAI Service</p></div></li>
-<li><span class="career-period">2023年3月</span><div><h3>農地関連の地理データ生成</h3><p>地理データ生成バッチのテストを担当。検算用SQLを作成し、生成されたGeoJSONの筆数を元データと照合しました。</p><p class="career-tech">Python、SQL、Azure</p></div></li>
-<li><span class="career-period">2022年1月〜6月</span><div><h3>公共施設の予約システム</h3><p>バックエンドの基本設計から総合テストまで担当。施設の予約・キャンセル・承認を扱うREST APIやGraphQL APIを実装しました。</p><p class="career-tech">Ruby on Rails、TypeScript、NestJS、GraphQL、MySQL、AWS</p></div></li>
-<li><span class="career-period">2021年11月〜2022年2月</span><div><h3>データパイプライン構築</h3><p>複数のシステムからBigQueryなどへデータを取り込むパイプラインを設計・実装。データ収集とバッチ処理も担当しました。</p><p class="career-tech">Python、BigQuery、Google Cloud、Selenium</p></div></li>
-<li><span class="career-period">2020年2月</span><div><h3>飲食店向けセルフオーダーシステム</h3><p>要件定義と基本設計を担当。バックエンドとインフラの技術選定、AWS構成、DB設計を行いました。</p><p class="career-tech">Ruby on Rails、TypeScript、React、AWS</p></div></li>
-<li><span class="career-period">2018年5月〜2020年4月</span><div><h3>マッチングアプリ（正社員）</h3><p>画面仕様から必要なAPIを洗い出し、iOS・Android向けのAPIを実装。管理画面のプッシュ通知機能や効果測定用SQLの作成も担当しました。</p><p class="career-tech">Ruby on Rails、JavaScript、MySQL、Oracle、AWS</p></div></li>
-<li><span class="career-period">2013年8月〜9月</span><div><h3>Webサイト制作</h3><p>WebサイトのHTML・CSSコーディングを担当しました。</p><p class="career-tech">HTML、CSS</p></div></li>
-<li><span class="career-period">2012年6月〜10月</span><div><h3>帳簿管理ソフトウェアの改修</h3><p>既存機能の保守・改修と新機能の開発を担当しました。</p><p class="career-tech">Microsoft Access、Oracle、MySQL</p></div></li>
+<li><span class="career-period">2023年7月〜2026年11月</span><div><h3>Webアプリケーションエンジニア（準委任）</h3><p><strong>FAQ・ヘルプデスク製品</strong>。フロントエンド・バックエンドの新機能開発と保守を担当。問い合わせ導線の可視化や操作履歴、生成AIを使った応答機能を開発し、検索・DBの性能改善と障害調査にも対応しました。</p><div class="career-tags" aria-label="使用技術"><span>Ruby on Rails</span><span>JavaScript</span><span>MariaDB</span><span>Solr</span><span>AWS</span><span>Azure OpenAI Service</span></div></div></li>
+<li><span class="career-period">2023年3月</span><div><h3>テストエンジニア</h3><p><strong>農地関連の地理データ生成</strong>。地理データ生成バッチのテストを担当。検算用SQLを作成し、生成されたGeoJSONの筆数を元データと照合しました。</p><div class="career-tags" aria-label="使用技術"><span>Python</span><span>SQL</span><span>Azure</span></div></div></li>
+<li><span class="career-period">2022年1月〜6月</span><div><h3>バックエンドエンジニア</h3><p><strong>公共施設の予約システム</strong>。バックエンドの基本設計から総合テストまで担当。施設の予約・キャンセル・承認を扱うREST APIやGraphQL APIを実装しました。</p><div class="career-tags" aria-label="使用技術"><span>Ruby on Rails</span><span>TypeScript</span><span>NestJS</span><span>GraphQL</span><span>MySQL</span><span>AWS</span></div></div></li>
+<li><span class="career-period">2021年11月〜2022年2月</span><div><h3>データエンジニア</h3><p><strong>データパイプライン構築</strong>。複数のシステムからBigQueryなどへデータを取り込むパイプラインを設計・実装。データ収集とバッチ処理も担当しました。</p><div class="career-tags" aria-label="使用技術"><span>Python</span><span>BigQuery</span><span>Google Cloud</span><span>Selenium</span></div></div></li>
+<li><span class="career-period">2020年2月</span><div><h3>システム設計担当</h3><p><strong>飲食店向けセルフオーダーシステム</strong>。要件定義と基本設計を担当。バックエンドとインフラの技術選定、AWS構成、DB設計を行いました。</p><div class="career-tags" aria-label="使用技術"><span>Ruby on Rails</span><span>TypeScript</span><span>React</span><span>AWS</span></div></div></li>
+<li><span class="career-period">2018年5月〜2020年4月</span><div><h3>Webアプリケーションエンジニア（正社員）</h3><p><strong>マッチングアプリ</strong>。画面仕様から必要なAPIを洗い出し、iOS・Android向けのAPIを実装。管理画面のプッシュ通知機能や効果測定用SQLの作成も担当しました。</p><div class="career-tags" aria-label="使用技術"><span>Ruby on Rails</span><span>JavaScript</span><span>MySQL</span><span>Oracle</span><span>AWS</span></div></div></li>
+<li><span class="career-period">2013年8月〜9月</span><div><h3>Web制作担当</h3><p><strong>Webサイト制作</strong>。WebサイトのHTML・CSSコーディングを担当しました。</p><div class="career-tags" aria-label="使用技術"><span>HTML</span><span>CSS</span></div></div></li>
+<li><span class="career-period">2012年6月〜10月</span><div><h3>業務アプリケーション開発担当</h3><p><strong>帳簿管理ソフトウェアの改修</strong>。既存機能の保守・改修と新機能の開発を担当しました。</p><div class="career-tags" aria-label="使用技術"><span>Microsoft Access</span><span>Oracle</span><span>MySQL</span></div></div></li>
 </ol></section>
 <section id="case-studies"><h2>開発・改善事例</h2>
 <details open><summary>お問い合わせ導線の新規開発</summary><p>FAQの問い合わせフローを図で確認できる管理画面と、操作・削除履歴を実装しました。複雑な導線を確認しやすいよう、フローの展開・折りたたみと、変更前後の比較に対応しました。</p><p>削除履歴では、データを残す論理削除と、データを削除して監査用の履歴を記録する方式を比較しました。PMと確認したところ、必要なのは削除操作を追跡できることで、復元の要件はありませんでした。そこで、削除と履歴記録を同じトランザクションで処理する方式を提案し、採用されました。</p>
