@@ -58,7 +58,7 @@ footer{padding:1.5rem 0 2.5rem;color:var(--muted);font-size:.9rem}
 </style>
 </head>
 <body>
-<header><nav class="wrap" aria-label="ページ内ナビゲーション"><a href="#work">できること</a><a href="#stack">技術スタック</a><a href="#history">主な実績</a><a href="#career">職歴</a><a href="#case-studies">開発・改善事例</a><a href="#conditions">稼働条件</a></nav></header>
+<header><nav class="wrap" aria-label="ページ内ナビゲーション"><a href="#work">できること</a><a href="#stack">技術スタック</a><a href="#history">主な実績</a><a href="#case-studies">開発・改善事例</a><a href="#career">職歴</a><a href="#conditions">稼働条件</a></nav></header>
 <main>
 <div class="hero"><div class="wrap"><p class="role">フリーランス Webエンジニア</p><h1>山口 仁志</h1><p class="lead">Ruby on Railsを中心に、Webアプリケーション開発に約6年携わってきました。仕様レビューから実装、QA・障害対応まで、開発と運用の両面を支援します。</p></div></div>
 <div class="wrap">
@@ -93,16 +93,6 @@ footer{padding:1.5rem 0 2.5rem;color:var(--muted);font-size:.9rem}
 <details><summary>マッチング・予約サービスのAPI開発</summary><p>マッチングアプリとレンタルスペース予約サービスのAPI開発を経験しました。</p></details>
 <details><summary>データパイプライン・地理データ処理</summary><p>データパイプライン開発や、農地関連システム向けの地番履歴の処理、登記簿データからのGeoJSON生成を経験しました。</p></details>
 </section>
-<section id="career"><h2>職歴</h2><ol class="career-list" role="list">
-<li><span class="career-period">2023年7月〜2026年11月</span><div><h3>Webアプリケーションエンジニア（準委任）</h3><p><strong>FAQ・ヘルプデスク製品</strong>。フロントエンド・バックエンドの新機能開発と保守を担当。問い合わせ導線の可視化や操作履歴、生成AIを使った応答機能を開発し、検索・DBの性能改善と障害調査にも対応しました。</p><div class="career-tags" aria-label="使用技術"><span>Ruby on Rails</span><span>HTML（ERB）</span><span>CSS</span><span>JavaScript</span><span>MariaDB</span><span>Solr</span><span>AWS</span><span>Azure OpenAI Service</span></div></div></li>
-<li><span class="career-period">2023年3月</span><div><h3>テストエンジニア</h3><p><strong>農地関連の地理データ生成</strong>。地理データ生成バッチのテストを担当。検算用SQLを作成し、生成されたGeoJSONの筆数を元データと照合しました。</p><div class="career-tags" aria-label="使用技術"><span>Python</span><span>SQL</span><span>Azure</span></div></div></li>
-<li><span class="career-period">2022年1月〜6月</span><div><h3>バックエンドエンジニア</h3><p><strong>公共施設の予約システム</strong>。バックエンドの基本設計から総合テストまで担当。施設の予約・キャンセル・承認を扱うREST APIやGraphQL APIを実装しました。</p><div class="career-tags" aria-label="使用技術"><span>Ruby on Rails</span><span>TypeScript</span><span>NestJS</span><span>GraphQL</span><span>MySQL</span><span>AWS</span></div></div></li>
-<li><span class="career-period">2021年11月〜2022年2月</span><div><h3>データエンジニア</h3><p><strong>データパイプライン構築</strong>。複数のシステムからBigQueryなどへデータを取り込むパイプラインを設計・実装。データ収集とバッチ処理も担当しました。</p><div class="career-tags" aria-label="使用技術"><span>Python</span><span>BigQuery</span><span>Google Cloud</span><span>Selenium</span></div></div></li>
-<li><span class="career-period">2020年2月</span><div><h3>システム設計担当</h3><p><strong>飲食店向けセルフオーダーシステム</strong>。要件定義と基本設計を担当。バックエンドとインフラの技術選定、AWS構成、DB設計を行いました。</p><div class="career-tags" aria-label="使用技術"><span>Ruby on Rails</span><span>TypeScript</span><span>React</span><span>AWS</span></div></div></li>
-<li><span class="career-period">2018年5月〜2020年4月</span><div><h3>Webアプリケーションエンジニア（正社員）</h3><p><strong>マッチングアプリ</strong>。画面仕様から必要なAPIを洗い出し、iOS・Android向けのAPIを実装。管理画面のプッシュ通知機能や効果測定用SQLの作成も担当しました。</p><div class="career-tags" aria-label="使用技術"><span>Ruby on Rails</span><span>JavaScript</span><span>MySQL</span><span>Oracle</span><span>AWS</span></div></div></li>
-<li><span class="career-period">2013年8月〜9月</span><div><h3>Web制作担当</h3><p><strong>Webサイト制作</strong>。WebサイトのHTML・CSSコーディングを担当しました。</p><div class="career-tags" aria-label="使用技術"><span>HTML</span><span>CSS</span></div></div></li>
-<li><span class="career-period">2012年6月〜10月</span><div><h3>業務アプリケーション開発担当</h3><p><strong>帳簿管理ソフトウェアの改修</strong>。既存機能の保守・改修と新機能の開発を担当しました。</p><div class="career-tags" aria-label="使用技術"><span>Microsoft Access</span><span>Oracle</span><span>MySQL</span></div></div></li>
-</ol></section>
 <section id="case-studies"><h2>開発・改善事例</h2>
 <details open><summary>お問い合わせ導線の新規開発</summary><p>FAQの問い合わせフローを図で確認できる管理画面と、操作・削除履歴を実装しました。複雑な導線を確認しやすいよう、フローの展開・折りたたみと、変更前後の比較に対応しました。</p><p>削除履歴では、データを残す論理削除と、データを削除して監査用の履歴を記録する方式を比較しました。PMと確認したところ、必要なのは削除操作を追跡できることで、復元の要件はありませんでした。そこで、削除と履歴記録を同じトランザクションで処理する方式を提案し、採用されました。</p>
 <p>削除と履歴記録のどちらが失敗しても、片方だけが反映されないことをテストしました。また、履歴に保存するツリーの最大サイズを設計段階で見積もり、保存容量を見直しました。ツリーの取得も一括化し、ノードごとにクエリが走る問題を解消しました。</p></details>
@@ -128,6 +118,16 @@ footer{padding:1.5rem 0 2.5rem;color:var(--muted);font-size:.9rem}
 <li>コードレビューでは、認証方式の移行漏れやロックファイルの更新漏れをマージ前に指摘しました。テストやCIログを根拠として添え、認可チェックの再レビューでは、追加されたチェックを外すと回帰テストが失敗することまで確認しました。</li>
 </ul></details>
 </section>
+<section id="career"><h2>職歴</h2><ol class="career-list" role="list">
+<li><span class="career-period">2023年7月〜2026年11月</span><div><h3>Webアプリケーションエンジニア（準委任）</h3><p><strong>FAQ・ヘルプデスク製品</strong>。フロントエンド・バックエンドの新機能開発と保守を担当。問い合わせ導線の可視化や操作履歴、生成AIを使った応答機能を開発し、検索・DBの性能改善と障害調査にも対応しました。</p><div class="career-tags" aria-label="使用技術"><span>Ruby on Rails</span><span>HTML（ERB）</span><span>CSS</span><span>JavaScript</span><span>MariaDB</span><span>Solr</span><span>AWS</span><span>Azure OpenAI Service</span></div></div></li>
+<li><span class="career-period">2023年3月</span><div><h3>テストエンジニア</h3><p><strong>農地関連の地理データ生成</strong>。地理データ生成バッチのテストを担当。検算用SQLを作成し、生成されたGeoJSONの筆数を元データと照合しました。</p><div class="career-tags" aria-label="使用技術"><span>Python</span><span>SQL</span><span>Azure</span></div></div></li>
+<li><span class="career-period">2022年1月〜6月</span><div><h3>バックエンドエンジニア</h3><p><strong>公共施設の予約システム</strong>。バックエンドの基本設計から総合テストまで担当。施設の予約・キャンセル・承認を扱うREST APIやGraphQL APIを実装しました。</p><div class="career-tags" aria-label="使用技術"><span>Ruby on Rails</span><span>TypeScript</span><span>NestJS</span><span>GraphQL</span><span>MySQL</span><span>AWS</span></div></div></li>
+<li><span class="career-period">2021年11月〜2022年2月</span><div><h3>データエンジニア</h3><p><strong>データパイプライン構築</strong>。複数のシステムからBigQueryなどへデータを取り込むパイプラインを設計・実装。データ収集とバッチ処理も担当しました。</p><div class="career-tags" aria-label="使用技術"><span>Python</span><span>BigQuery</span><span>Google Cloud</span><span>Selenium</span></div></div></li>
+<li><span class="career-period">2020年2月</span><div><h3>システム設計担当</h3><p><strong>飲食店向けセルフオーダーシステム</strong>。要件定義と基本設計を担当。バックエンドとインフラの技術選定、AWS構成、DB設計を行いました。</p><div class="career-tags" aria-label="使用技術"><span>Ruby on Rails</span><span>TypeScript</span><span>React</span><span>AWS</span></div></div></li>
+<li><span class="career-period">2018年5月〜2020年4月</span><div><h3>Webアプリケーションエンジニア（正社員）</h3><p><strong>マッチングアプリ</strong>。画面仕様から必要なAPIを洗い出し、iOS・Android向けのAPIを実装。管理画面のプッシュ通知機能や効果測定用SQLの作成も担当しました。</p><div class="career-tags" aria-label="使用技術"><span>Ruby on Rails</span><span>JavaScript</span><span>MySQL</span><span>Oracle</span><span>AWS</span></div></div></li>
+<li><span class="career-period">2013年8月〜9月</span><div><h3>Web制作担当</h3><p><strong>Webサイト制作</strong>。WebサイトのHTML・CSSコーディングを担当しました。</p><div class="career-tags" aria-label="使用技術"><span>HTML</span><span>CSS</span></div></div></li>
+<li><span class="career-period">2012年6月〜10月</span><div><h3>業務アプリケーション開発担当</h3><p><strong>帳簿管理ソフトウェアの改修</strong>。既存機能の保守・改修と新機能の開発を担当しました。</p><div class="career-tags" aria-label="使用技術"><span>Microsoft Access</span><span>Oracle</span><span>MySQL</span></div></div></li>
+</ol></section>
 <section id="conditions"><h2>希望する稼働条件</h2><dl>
 <div><dt>契約形態</dt><dd>業務委託（準委任）</dd></div>
 <div><dt>稼働形態</dt><dd>フルリモートを希望しています。都心への出社も可能です。定例や打ち合わせの時間は調整可能です。</dd></div>
